@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-04T01:51:41Z",
+  "fetched_at": "2026-11-28T03:41:41Z",
   "total": 123,
   "records": [
     {
@@ -165,9 +165,9 @@
       "q3_cleaningstartdate": "3/8/2026",
       "q3_cleaningenddate": "4/8/2026",
       "remarks_q3": "nil",
-      "q4_cleaningstartdate": "2/11/2026",
-      "q4_cleaningenddate": "4/11/2026",
-      "remarks_q4": "nil",
+      "q4_cleaningstartdate": "30/11/2026",
+      "q4_cleaningenddate": "30/11/2026",
+      "remarks_q4": "Only the cooked food section is closed.",
       "other_works_startdate": "2/5/2025",
       "other_works_enddate": "30/6/2025",
       "remarks_other_works": "Repairs and Redecoration",
