@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T03:41:41Z",
+  "fetched_at": "2026-12-14T09:48:36Z",
   "total": 123,
   "records": [
     {
@@ -2838,9 +2838,9 @@
       "q4_cleaningstartdate": "12/10/2026",
       "q4_cleaningenddate": "13/10/2026",
       "remarks_q4": "nil",
-      "other_works_startdate": "8/12/2025",
-      "other_works_enddate": "10/12/2025",
-      "remarks_other_works": "Cleaning",
+      "other_works_startdate": "14/12/2026",
+      "other_works_enddate": "16/12/2026",
+      "remarks_other_works": "nil",
       "latitude_hc": "1.317100048",
       "longitude_hc": "103.8793793",
       "photourl": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153128123.jpg",
